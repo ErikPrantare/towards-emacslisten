@@ -1,6 +1,9 @@
 * Towards EmacsListen
 Consolidating information on using voice control for Emacs.
 
+Note: This is an old research document.  For the project that came to
+embody the goals of this research, see [[https://emacslisten.org]].
+
 ** Purpose
 Emacs, with its hackability and wide range of application, has the
 potential to be the ultimate environment for voice controlled
